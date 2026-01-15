@@ -9,9 +9,6 @@ const transporter = nodeMailer.createTransport({
   auth: {
     user: process.env.EMAIL,
     pass: process.env.EMAIL_PASSWORD
-  },
-  tls: {
-    rejectUnauthorized: false
   }
 });
 
@@ -43,4 +40,5 @@ const day = now.getDate();
 };
 
 module.exports = { transporter, sendMail };
+
 
