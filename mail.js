@@ -4,8 +4,8 @@ require('dotenv').config();
 
 const transporter = nodeMailer.createTransport({
   host: "smtp.gmail.com",
-  port: 587,
-  secure: false,
+  port: 465,
+  secure: true,
   auth: {
     user: process.env.EMAIL,
     pass: process.env.EMAIL_PASSWORD
@@ -43,3 +43,4 @@ const day = now.getDate();
 };
 
 module.exports = { transporter, sendMail };
+
